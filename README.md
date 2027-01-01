@@ -1,38 +1,37 @@
+# Blockchain and NFT-Based Genomic Data Management
 
-# Blockchain Supply Chain Management
-
-A blockchain-based supply chain management system designed to improve transparency, security, and traceability of products from manufacturer to customer.
+A blockchain and NFT-based system for secure genomic data management, ensuring privacy, ownership, and controlled access to sensitive genetic information.
 
 ## Problem
-Traditional supply chain systems lack transparency, making it difficult to verify product authenticity and track product movement. This can lead to counterfeit products and loss of trust.
+Genomic data is highly sensitive and personal. Traditional centralized systems are vulnerable to data breaches, unauthorized access, and lack of true ownership for individuals over their own genetic data.
 
 ## Solution
-This project uses blockchain technology and smart contracts to record every stage of the supply chain in a secure and tamper-proof manner. Each transaction is stored on the blockchain, allowing authorized users to verify the complete history of a product.
+This project uses blockchain technology and NFTs to represent ownership of genomic data. Smart contracts control who can access the data, ensuring transparency, security, and consent-based sharing without relying on a central authority.
 
 ## Key Features
-- Secure product registration
-- End-to-end product tracking
-- Tamper-proof transaction records
-- Smart contract based verification
-- Improved transparency between manufacturers, distributors, retailers, and customers
-- Reduced risk of counterfeit products
+- NFT-based ownership of genomic data
+- Secure and tamper-proof data records
+- Consent-based access control using smart contracts
+- Privacy protection for sensitive genetic information
+- Transparent access history on the blockchain
+- Decentralized and trustless data sharing
 
 ## How It Works
-1. Manufacturer registers a product on the blockchain.
-2. Product ownership is transferred to the distributor.
-3. Distributor transfers the product to the retailer.
-4. Customer can verify the product history and authenticity.
+1. User registers their genomic data on the system.
+2. An NFT is minted representing ownership of the data.
+3. The owner grants access permission through a smart contract.
+4. Authorized researchers or institutions can access the data.
+5. Every access is recorded permanently on the blockchain.
 
 ## Technologies Used
-- Blockchain
-- Smart Contracts
 - Solidity
-- Ethereum
+- Ethereum Blockchain
+- Smart Contracts
+- NFTs (ERC-721)
+- Remix IDE
 
-## Future Enhancements
-- QR code based product verification
-- Mobile application for customers
-- Integration with IoT sensors for real-time tracking
-
-## Author
-Sivasubramaniyan B
+## Future Scope
+- Integration with IPFS for decentralized storage
+- Web3 frontend for user interaction
+- Advanced encryption for genomic data
+- Role-based access for hospitals and researchers
